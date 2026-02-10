@@ -7,7 +7,6 @@ class Category(models.Model):
     category_name = models.CharField(max_length=100, unique=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
-    list_editable = ('is_featured',)
 
     class Meta:
         verbose_name_plural = 'categories'
