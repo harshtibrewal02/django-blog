@@ -6,17 +6,16 @@ A full-featured blog web application built with **Django**. It supports user aut
 
 ## 📸 Screenshots
 
+### Public Pages
 | Home Page | Blog Detail |
-|-----------|-------------|
-| <img width="1295" height="881" alt="image" src="https://github.com/user-attachments/assets/553188ab-1031-4a5e-90bc-561920c2ac13" />
- | <img width="1876" height="776" alt="image" src="https://github.com/user-attachments/assets/fb3a0ad4-b02d-439a-815e-32d778a7a2df" />
- |
+|:---------:|:-----------:|
+| <img width="600" alt="Home Page" src="https://github.com/user-attachments/assets/553188ab-1031-4a5e-90bc-561920c2ac13" /> | <img width="600" alt="Blog Detail" src="https://github.com/user-attachments/assets/a6e5c2c8-ffe7-4b1b-9655-4543b8cd7ac4" /> |
 
-| Dashboard | Manage Posts |
-|-----------|--------------|
-| <img width="1251" height="857" alt="image" src="https://github.com/user-attachments/assets/a6e5c2c8-ffe7-4b1b-9655-4543b8cd7ac4" />
- | <img width="1224" height="893" alt="image" src="https://github.com/user-attachments/assets/34b3ae8b-ffc1-4819-8b98-29b0db585f4d" />
- |
+### Author Dashboard
+| Dashboard Overview | Manage Posts |
+|:-----------------:|:------------:|
+| <img width="600" alt="Dashboard" src="https://github.com/user-attachments/assets/fb3a0ad4-b02d-439a-815e-32d778a7a2df" /> | <img width="600" alt="Manage Posts" src="https://github.com/user-attachments/assets/34b3ae8b-ffc1-4819-8b98-29b0db585f4d" /> |
+
 
 ---
 
