@@ -10,11 +10,15 @@ A full-featured blog web application built with **Django**. It supports user aut
 
 | Home Page | Blog Detail |
 |-----------|-------------|
-| ![Home Page](screenshots/home.png) | ![Blog Detail](screenshots/blog_detail.png) |
+| ![Home Page]<img width="1295" height="881" alt="image" src="https://github.com/user-attachments/assets/553188ab-1031-4a5e-90bc-561920c2ac13" />
+ | ![Blog Detail]<img width="1876" height="776" alt="image" src="https://github.com/user-attachments/assets/fb3a0ad4-b02d-439a-815e-32d778a7a2df" />
+ |
 
 | Dashboard | Manage Posts |
 |-----------|--------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Posts](screenshots/posts.png) |
+| ![Dashboard]<img width="1251" height="857" alt="image" src="https://github.com/user-attachments/assets/a6e5c2c8-ffe7-4b1b-9655-4543b8cd7ac4" />
+ | ![Posts]<img width="1224" height="893" alt="image" src="https://github.com/user-attachments/assets/34b3ae8b-ffc1-4819-8b98-29b0db585f4d" />
+ |
 
 ---
 
