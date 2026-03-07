@@ -215,4 +215,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Harsh Tibrewal**  
-GitHub: [@harshtibrewal02](https://github.com/harshtibrewal02)
+Email: harshtibrewal2003@gmail.com
